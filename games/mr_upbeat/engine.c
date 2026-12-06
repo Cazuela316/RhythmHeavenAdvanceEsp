@@ -146,9 +146,9 @@ struct CueDefinition *mr_upbeat_cue_index[] = {
     END_OF_CUE_INDEX
 };
 
-const char D_0805a674[] = "Nuevo record!";
+const char D_0805a674[] = "ˆ¿Nuevo record!";
 
-const char D_0805a684[] = "Buen trabajo!";
+const char D_0805a684[] = "ˆ¿Buen trabajo!";
 
 
   //  //  //  GAME ENGINE DATA  //  //  //

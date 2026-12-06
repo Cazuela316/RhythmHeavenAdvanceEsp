@@ -24,7 +24,7 @@ Sientete libre de unirte a nuestro [server de Discord](https://discord.com/invit
 2. Open your BPS patcher tool
 3. Select your *Rhythm Tengoku* ROM
 4. Apply the downloaded patch
-5. Load the patched ROM in your emulator or flashcard
+5. Load the patched ROM in your emulator or flashcard (if the option is available, set the save type to SRAM so your data saves correctly.)
 
 ## Building from Source
 

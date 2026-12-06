@@ -92,11 +92,13 @@ struct DebugMenuEntry debug_menu_entry_table[] = {
         /* Label */ "‚`‚„‚–‚…‚’‚”‚…‚‚ƒ‚‰‚",
         /* Epil. */ FALSE
     },
+    #ifdef RUMBLE
     /* GBP Handshake */ {
         /* Scene */ &scene_gbp_handshake,
         /* Label */ "‚f‚a‚o@‚g‚‚‚„‚“‚ˆ‚‚‹‚…",
         /* Epil. */ FALSE
     },
+    #endif
     /* Disclaimer */ {
         /* Scene */ &scene_disclaimer,
         /* Label */ "‚c‚‰‚“‚ƒ‚Œ‚‚‰‚‚…‚’",
@@ -351,7 +353,7 @@ struct DebugMenuEntry debug_menu_entry_table[] = {
     },
     /* Spaceball (Extra) */ {
         /* Scene */ &scene_spaceball_extra,
-        /* Label */ "‚r‚‚‚ƒ‚…‚‚‚‚Œ‚Œ@i‚d‚˜‚”‚’‚j",
+        /* Label */ "‚r‚‚‚ƒ‚…‚‚‚‚Œ‚Œ@i‚d‚˜‚”‚’‚j@‚v‚h‚o",
         /* Epil. */ TRUE
     },
     /* The Clappy Trio */ {
@@ -561,7 +563,7 @@ struct DebugMenuEntry debug_menu_entry_table[] = {
     },
     /* Remix 1 (Extra) */ {
         /* Scene */ &scene_remix_1_extra,
-        /* Label */ "‚q‚…‚‚‰‚˜@‚P@i‚d‚˜‚”‚’‚j@‚v‚h‚o",
+        /* Label */ "‚d‚˜‚”‚’‚@‚q‚…‚‚‰‚˜@‚v‚h‚o",
         /* Epil. */ TRUE
     },
     /* Drum Intro (Unused 1) */ {

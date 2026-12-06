@@ -6335,7 +6335,12 @@
         },
         {
             "sample": "rt_tempo_8.wav",
-            "pitch": "B6"
+            "pitch": "B6",
+            "loop": [
+                45143,
+                48351
+            ]
+
         },
         {
             "sample": "rt_tempo_9.wav",
@@ -6491,6 +6496,26 @@
         },
         {
             "sample": "noise_4.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "sample_076_fast.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "sample_078_fast.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "sample_080_fast.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "sample_082_fast.wav",
+            "pitch": "C5"
+        },
+        {
+            "sample": "sample_083_fast.wav",
             "pitch": "C5"
         }
     ]

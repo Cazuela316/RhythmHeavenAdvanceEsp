@@ -452,7 +452,7 @@ void cafe_print_dialogue(void) {
                     strcat(s, "ˆ¿Oye! ˆ¿Escuch‡Q que sacaste un perfecto en ");
                     strcat(s, "\0051" "\0015");
                     strcat(s, levelName);
-                    strcat(s, "\0054" "\0018" "!\n");
+                    strcat(s, "\0054" "\0018" "!\n\n");
                     string = s;
                     activity->levelID = LEVEL_NULL;
                     dialogueTask = CAFE_EV_CAMPAIGN_CLEAR_00;
